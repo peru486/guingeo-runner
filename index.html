@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Guingeo — Chifle Runner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="container">
+  <canvas id="gameCanvas" width="900" height="300"></canvas>
+  <div id="ui">
+    <div id="score">Puntaje: <span id="scoreVal">0</span></div>
+    <div id="highscore">Récord: <span id="highVal">0</span></div>
+  </div>
+  <div id="overlay" class="visible">
+    <h1>Guingeo — Chifle Runner</h1>
+    <p>Salta las palmeritas. Toca la pantalla o presiona <strong>Espacio</strong> para saltar.</p>
+    <img id="qr" alt="QR a Instagram Guingeo">
+    <p class="small">Escanea el QR para visitar la página provisional</p>
+    <button id="startBtn">Jugar</button>
+  </div>
+
+  <div id="gameover" class="hidden">
+    <h2>Te quedaste sin chifles 😭</h2>
+    <p>Inténtalo de nuevo 🍌</p>
+    <button id="restartBtn">Reintentar</button>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
